@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "C:\VO_Slicer_Lite\vo_slicer_lite.py", line 170, in <module>
-    ex = VO_Slicer_Lite()
-         ^^^^^^^^^^^^^^
-NameError: name 'VO_Slicer_Lite' is not defined
